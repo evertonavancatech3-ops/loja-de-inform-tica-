@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Loja de Informática & Games</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "tiny-slider": "https://esm.sh/tiny-slider@2.9.4"
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="identity">
+        <img src="assets/logo.png" alt="Loja de Informática & Games Evinho Brasil" class="logo">
+        <div class="title-group">
+          <h1>Loja de Informática & Games</h1>
+        </div>
+      </div>
+      <div class="contact-inline">
+        <div class="address">Rua costaira 456 – São Paulo/SP</div>
+        <form id="quickEmail" class="email-form" onsubmit="event.preventDefault(); sendQuickEmail();">
+          <input type="email" id="emailInput" placeholder="Seu e-mail para resposta rápida" required>
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#computadores">Computadores</a></li>
+        <li><a href="#perifericos">Periféricos</a></li>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#promocoes">Promoções</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="carousel-wrap">
+        <div id="carousel" class="carousel">
+          <div class="slide"><img src="assets/banner1.png" alt="Notebooks gamers"></div>
+          <div class="slide"><img src="assets/banner2.png" alt="Cadeiras gamer"></div>
+          <div class="slide"><img src="assets/banner3.png" alt="Consoles e acessórios"></div>
+        </div>
+      </div>
+
+      <div class="monitors">
+        <div class="monitor">
+          <img src="assets/monitor_sf1.png" alt="Street Fighter 1">
+        </div>
+        <div class="monitor">
+          <img src="assets/monitor_sf2.png" alt="Street Fighter 2">
+        </div>
+      </div>
+    </section>
+
+    <section id="produtos" class="product-grid">
+      <h2>Destaques</h2>
+      <div class="cards" id="productCards">
+        <!-- Cards injected by JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-columns">
+      <div>
+        <h3>Contato</h3>
+        <p>Telefone: (11) 99999-9999</p>
+        <p>WhatsApp: (11) 9 9999-9999</p>
+        <p>E-mail: contato@lojagames.com.br</p>
+      </div>
+      <div>
+        <h3>Siga-nos</h3>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+      <div>
+        <h3>Segurança</h3>
+        <p>A loja utiliza conexões seguras. Consulte nossa <a href="#">política de privacidade</a>.</p>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Loja de Informática & Games</div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+
+</html>
